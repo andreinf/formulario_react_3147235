@@ -22,10 +22,7 @@
             type="text"
             id="nombre"
             name="nombre"
-            required
-            placeholder="Porfavor ingresa tu nombre"
-            autofocus
-            pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,40}" />
+            placeholder="Porfavor ingresa tu nombre" />
         </div>
 
              <div class="form-group">
@@ -34,21 +31,20 @@
             type="email"
             id="email"
             name="email"
-            required
+            
             placeholder="Porfavor ingresa tu correo"
-            pattern="^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$" />
+          />
         </div>
 
         <div class="form-group">
           <label for="edad">Edad:</label>
           <input
             type="text"
-            id="nombre"
-            name="nombre"
-            required
+            id="edad"
+            name="edad"
+            
             placeholder="Porfavor ingresa tu edad"
-            autofocus
-            pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,40}" />
+            />
         </div>
 
         <div class="form-group">
@@ -56,7 +52,7 @@
           <select
             id="copcion"
             name="opcion"
-            required>
+            >
             <option value="">Selecciona una opcion</option>
             <option value=".">.</option>
             <option value=".">.</option>
@@ -73,7 +69,7 @@
             id="Si"
             name="Piensas comprar un carro"
             value="Si"
-            required />
+             />
           <label
             for="Si"
             style="display: inline; margin-left: 5px"
@@ -108,7 +104,7 @@
           <select
             id="marca"
             name="marca"
-            required>
+            >
             <option value="">Selecciona una opcion</option>
             <option value="Audi">Audi</option>
             <option value="Chevrolet">Chevrolet</option>
@@ -136,7 +132,21 @@
             placeholder="Porfavor ingresa tus comentarios"></textarea>
         </div>
 
-        <button type="submit" title="Enviar">Enviar</button>
-      </form>    
+        <input type="submit" id="submit" value="submit">
+      </form>
+    </div>
+    <div id="modal-success" class="modal hidden">
+  <div class="modal-content">
+    <h2>Datos enviados con éxito</h2>
+    <button id="close-modal">Cerrar</button>
+  </div>
+</div>
+
+  <script type="module" src="./js/main.js"></script>
+      
   </body>
+
+
+
+  
 </html>
