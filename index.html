@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+     <link rel="stylesheet" href="./css/style.css">
+
+  </head>
+  <body>
+
+    <h1>Formulario SENA V1</h1>
+    <h2>GRACIAS POR DEJAR SUS DATOS</h2>
+    <div class="container">
+      
+      <form id="miFormulario" novalidate>
+
+        <div class="form-group">
+          <label for="nombre">Porfavor ingresa tu nombre:</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            required
+            placeholder="Porfavor ingresa tu nombre"
+            autofocus
+            pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,40}" />
+        </div>
+
+             <div class="form-group">
+          <label for="email">Correo electrónico:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="Porfavor ingresa tu correo"
+            pattern="^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$" />
+        </div>
+
+        <div class="form-group">
+          <label for="edad">Edad:</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            required
+            placeholder="Porfavor ingresa tu edad"
+            autofocus
+            pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ ]{3,40}" />
+        </div>
+
+        <div class="form-group">
+          <label for="ciudad">Elige una opción:</label>
+          <select
+            id="copcion"
+            name="opcion"
+            required>
+            <option value="">Selecciona una opcion</option>
+            <option value=".">.</option>
+            <option value=".">.</option>
+            <option value=".">.</option>
+            <option value=".">.</option>
+            <option value=".">.</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>¿Planeas comprar un coche nuevo en los próximos 5 años?:</label>
+          <input
+            type="radio"
+            id="Si"
+            name="Piensas comprar un carro"
+            value="Si"
+            required />
+          <label
+            for="Si"
+            style="display: inline; margin-left: 5px"
+            >Si</label
+          ><br />
+
+          <input
+            type="radio"
+            id="No"
+            name="Piensas comprar un carro"
+            value="No" />
+          <label
+            for="No"
+            style="display: inline; margin-left: 5px"
+            >No</label
+          ><br />
+
+          <input
+            type="radio"
+            id="Tal vez"
+            name="Piensas comprar un carro"
+            value="Tal vez" />
+          <label
+            for="Tal vez"
+            style="display: inline; margin-left: 5px"
+            >Tal vez</label
+          >
+        </div>
+
+          <div class="form-group">
+          <label for="marca">Cual es tu marca favorita de carros:</label>
+          <select
+            id="marca"
+            name="marca"
+            required>
+            <option value="">Selecciona una opcion</option>
+            <option value="Audi">Audi</option>
+            <option value="Chevrolet">Chevrolet</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>¿Qué tipo de medio de transporte tienes?:</label>
+          <div class="opciones-check" id="transporte-group">
+            <label><input type="checkbox" name="transporte" value="Carro"> Carro</label>
+            <label><input type="checkbox" name="transporte" value="Bote"> Bote</label>
+            <label><input type="checkbox" name="transporte" value="Bicicleta"> Bicicleta</label>
+            <label><input type="checkbox" name="transporte" value="Moto"> Moto</label>
+            <label><input type="checkbox" name="transporte" value="Avion"> Avion</label>
+
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="comentarios">Comentarios adicionales:</label>
+          <textarea
+            id="comentarios"
+            name="comentarios"
+            rows="4"
+            placeholder="Porfavor ingresa tus comentarios"></textarea>
+        </div>
+
+        <button type="submit" title="Enviar">Enviar</button>
+      </form>    
+  </body>
+</html>
